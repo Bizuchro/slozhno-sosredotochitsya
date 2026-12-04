@@ -1,0 +1,32 @@
+:root.theme-light {
+  --page-bg: #fff1f7;
+  --background-image: url("../images/cover-image-light.png");
+  --accent-color: #ff8dcb;
+  --main-text-color: #353430;
+  --heading-color: #353430;
+  --title-color: #ffc2e6;
+  --highlight-text-color: #353430;
+  --menu-color: #353430;
+  --menu-hover-color: rgba(50, 49, 45, 0.4);
+  color-scheme: light;
+}
+.theme-light .header-record {
+  display: none;
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark):not(.theme-light) {
+    --page-bg: #fff1f7;
+    --background-image: url("../images/cover-image-light.png");
+    --accent-color: #ff8dcb;
+    --main-text-color: #353430;
+    --heading-color: #353430;
+    --title-color: #ffc2e6;
+    --highlight-text-color: #353430;
+    --menu-color: #353430;
+    --menu-hover-color: rgba(50, 49, 45, 0.4);
+    color-scheme: light;
+  }
+  :root:not(.theme-dark):not(.theme-light) .header-record {
+    display: none;
+  }
+}

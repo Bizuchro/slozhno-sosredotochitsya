@@ -1,0 +1,14 @@
+:root {
+  --page-bg: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --accent-color: #ff0070;
+  --main-text-color: #f1b2ce;
+  --heading-color: #ff0070;
+  --title-color: #db00ff;
+  --highlight-text-color: #000028;
+  --menu-color: #ff0070;
+  --menu-hover-color: rgba(255, 0, 112, 0.4);
+  --page-gutter: 10px;
+  --heading-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --font-family: "IBM Plex Mono", monospace;
+}
